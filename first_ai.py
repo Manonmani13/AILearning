@@ -1,4 +1,3 @@
-
 from sklearn.tree import DecisionTreeClassifier
 
 # 1. Training data
