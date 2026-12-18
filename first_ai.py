@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> 8772a92d54ab1bda28233ce2eaa6781c2666e5d4
 from sklearn.tree import DecisionTreeClassifier
 
 # 1. Training data
